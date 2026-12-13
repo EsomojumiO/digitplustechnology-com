@@ -119,13 +119,13 @@ export const portfolioProjects: PortfolioProject[] = [
     writeUps: ["microsoft-entra-intune-small-business-nigeria"],
   },
   {
-    id: "rural-school-lab-ipele",
-    title: "A 20-seat computer lab for a rural secondary school",
+    id: "rural-school-lab",
+    title: "A computer lab for a rural secondary school",
     sector: "Education",
     industry: "education",
-    location: "Ipele, Ondo State",
+    location: "South-west Nigeria",
     summary:
-      "A complete lab for a school with no fixed-line internet and unreliable grid power: a protected power circuit, Starlink, twenty wired seats, and the maintenance plan that keeps the room teaching past year three.",
+      "A complete lab for a school with no fixed-line internet and unreliable grid power: a protected power circuit, Starlink, wired seats, and the maintenance plan that keeps the room teaching past year three.",
     services: [
       "infrastructure-solutions",
       "hardware-supply",
@@ -133,23 +133,22 @@ export const portfolioProjects: PortfolioProject[] = [
       "managed-services",
     ],
     figures: [
-      { value: "20", label: "Wired workstations" },
       { value: "3 weeks", label: "From start to handover" },
       { value: "1", label: "Standard image on every machine" },
     ],
     delivered: [
-      "20 business-class small-form-factor desktops: quad-core, 8GB RAM, 256GB SSD, Windows 11 Pro, 22-inch monitors",
+      "Business-class small-form-factor desktops on SSD, with wired keyboards and mice",
       "Power protection: the lab on its own dedicated, surge-protected, earthed circuit",
       "Starlink, roof-mounted and earthed, bridged into a gateway with DNS filtering and per-device rate limits",
       "A wired gigabit backbone to every seat, with Wi-Fi for staff devices",
-      "One golden image cloned to all twenty machines, students on standard accounts",
+      "One golden image cloned to every machine, students on standard accounts",
       "Recovery training, an on-site spares kit, a written maintenance schedule and full documentation",
     ],
     constraint:
-      "No fibre to pull, mobile broadband too weak for twenty sessions, and grid power that cannot be trusted for a forty-minute lesson.",
+      "No fibre to pull, mobile broadband too weak for a full room of sessions, and grid power that cannot be trusted for a forty-minute lesson.",
     decision: {
       title: "Protect the power, then connect, then equip",
-      body: "Schools usually spend the whole budget on computers and find nothing safe to run them on. We measured the load, about 2.25kW sustained, and put the lab on its own protected, earthed circuit before anything else. Small-form-factor desktops keep that load low, and only then came Starlink and the machines.",
+      body: "Schools usually spend the whole budget on computers and find nothing safe to run them on. We measured the load and put the lab on its own protected, earthed circuit before anything else. Small-form-factor desktops keep that load low, and only then came Starlink and the machines.",
     },
     writeUps: ["rural-school-computer-lab-starlink"],
   },

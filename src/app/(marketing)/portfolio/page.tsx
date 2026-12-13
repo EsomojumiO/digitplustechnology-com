@@ -38,7 +38,7 @@ import { absoluteUrl, breadcrumbSchema } from "@/lib/seo/schema";
 
 const PATH = "/portfolio";
 const DESCRIPTION =
-  "Real Digitplus projects: workstations and printing for a hospital in Abuja, managed devices for a law practice, and a solar-powered school lab in Ondo State.";
+  "Real Digitplus projects: workstations and printing for a hospital in Abuja, managed devices for a law practice, and a computer lab for a rural school in south-west Nigeria.";
 
 export const metadata: Metadata = buildMetadata({
   title: "Portfolio: Projects We Have Delivered",
