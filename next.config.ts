@@ -109,6 +109,13 @@ const nextConfig: NextConfig = {
         destination: "/insights/case-studies",
         permanent: true,
       },
+
+      // Case-study slug renamed so the URL no longer names the client's town.
+      {
+        source: "/insights/school-computer-lab-ipele-ondo-starlink",
+        destination: "/insights/rural-school-computer-lab-starlink",
+        permanent: true,
+      },
     ];
   },
 };

@@ -151,7 +151,7 @@ export const portfolioProjects: PortfolioProject[] = [
       title: "Protect the power, then connect, then equip",
       body: "Schools usually spend the whole budget on computers and find nothing safe to run them on. We measured the load, about 2.25kW sustained, and put the lab on its own protected, earthed circuit before anything else. Small-form-factor desktops keep that load low, and only then came Starlink and the machines.",
     },
-    writeUps: ["school-computer-lab-ipele-ondo-starlink"],
+    writeUps: ["rural-school-computer-lab-starlink"],
   },
 ];
 
