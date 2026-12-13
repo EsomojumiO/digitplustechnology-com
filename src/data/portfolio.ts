@@ -133,7 +133,6 @@ export const portfolioProjects: PortfolioProject[] = [
       "managed-services",
     ],
     figures: [
-      { value: "3 weeks", label: "From start to handover" },
       { value: "1", label: "Standard image on every machine" },
     ],
     delivered: [
