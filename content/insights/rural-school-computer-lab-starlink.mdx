@@ -1,7 +1,7 @@
 ---
-title: "A 20-Seat Computer Lab in Ipele: What It Actually Takes to Put a Rural School Online"
-slug: "school-computer-lab-ipele-ondo-starlink"
-excerpt: "How we built a 20-workstation secondary school lab in Ipele, Ondo State, with protected power and Starlink connectivity, and the maintenance design that keeps it alive past year three."
+title: "A Computer Lab for a Rural School: What It Actually Takes to Put a School Online"
+slug: "rural-school-computer-lab-starlink"
+excerpt: "How we built a computer lab for a rural secondary school in south-west Nigeria, with protected power and Starlink connectivity, and the maintenance design that keeps it alive past year three."
 category: "Infrastructure"
 tags:
   - "education"
@@ -13,13 +13,13 @@ tags:
 author: "Digitplus Technology"
 publishedAt: "2026-08-15"
 updatedAt: "2026-10-14"
-cover: "/images/insights/school-computer-lab-ipele-ondo-starlink.jpg"
+cover: "/images/insights/rural-school-computer-lab-starlink.jpg"
 coverAlt: "A room filled with lots of desks and computers"
 draft: false
 seo:
   metaTitle: "Building a Rural School Computer Lab with Starlink in Nigeria"
-  metaDescription: "A 20-workstation school lab in Ipele, Ondo State: the power maths, Starlink setup, machines, filtering, and what the school has to keep paying for."
-  ogImage: "/images/insights/school-computer-lab-ipele-ondo-starlink.jpg"
+  metaDescription: "A computer lab for a rural school in south-west Nigeria: the power maths, Starlink setup, machines, filtering, and what the school has to keep paying for."
+  ogImage: "/images/insights/rural-school-computer-lab-starlink.jpg"
 ---
 
 Most Nigerian secondary school computer labs are dead within three years. Not
@@ -28,19 +28,19 @@ internet stopped working when somebody changed a password, nobody remembers
 who the supplier was, and the room is now used for storage.
 
 This happens because labs get bought instead of built. A donor writes a
-cheque, twenty machines arrive, someone cuts a ribbon, and nobody ever answers
+cheque, the machines arrive, someone cuts a ribbon, and nobody ever answers
 the question of who owns the room on day 400.
 
-When we built a 20-seat lab for a secondary school in Ipele, Ondo State, we
-designed against that outcome specifically. Here is the whole build, including
-the parts the school still has to carry.
+When we built a computer lab for a rural secondary school in south-west
+Nigeria, we designed against that outcome specifically. Here is the whole
+build, including the parts the school still has to carry.
 
 ## The site problem
 
-Ipele is not Abuja. Two constraints defined everything:
+A rural school is not an Abuja office. Two constraints defined everything:
 
 **No fixed-line internet.** There is no fibre to pull, and mobile broadband in
-the area is not dependable enough to run twenty concurrent sessions. Any plan
+the area is not dependable enough to run a full room of sessions. Any plan
 that assumed a 4G router was going to fail in week two.
 
 **Grid power that cannot be relied on for a class period.** A lesson is forty
@@ -55,25 +55,22 @@ whole budget, then discover there is nothing to run them on.
 
 ## Power: the actual maths
 
-We worked from measured load, not guesswork.
+Work from measured load, not guesswork. List everything that runs during a
+lesson and add it up:
 
-| Load | Draw |
-| --- | --- |
-| 20 × small-form-factor desktop | ~1,200W |
-| 20 × 22" LED monitor | ~400W |
-| Starlink terminal | ~60W |
-| Switch, access point, gateway | ~35W |
-| Lighting and ceiling fans | ~250W |
-| Teacher station and projector | ~300W |
-| **Sustained total** | **~2.25kW** |
+- every desktop and every monitor
+- the Starlink terminal
+- the switch, access point and gateway
+- lighting and ceiling fans
+- the teacher station and projector
 
-That gives a sustained draw of roughly 2.25kW, with peaks around 2.6kW during
-simultaneous startup, which is exactly what happens when twenty students power
+That gives the sustained draw. Then allow for the higher peak during
+simultaneous startup, which is exactly what happens when a whole class powers
 on at 8:00am.
 
-That number sized the lab's circuit. The lab went onto its own dedicated,
+That number sizes the lab's circuit. The lab went onto its own dedicated,
 surge-protected, properly earthed circuit, separate from the rest of the
-school's wiring, so a surge on the grid does not reach twenty machines at once.
+school's wiring, so a surge on the grid does not reach every machine at once.
 When a fault takes out the staff room, the lab stays up. That circuit is ordinary
 [infrastructure work](/services/infrastructure-solutions), and it is the
 cheapest part of the build to get right at installation and the most expensive
@@ -101,14 +98,14 @@ lightning protection and bonding to the building earth. A satellite terminal on
 a roof in a lightning-prone region without earthing is a liability, not an
 asset.
 
-**Router in bridge mode.** We do not run twenty machines off the Starlink
-router's built-in Wi-Fi. The terminal is bridged into a proper gateway, which
-handles DHCP, filtering and traffic policy.
+**Router in bridge mode.** We do not run a whole room of machines off the
+Starlink router's built-in Wi-Fi. The terminal is bridged into a proper
+gateway, which handles DHCP, filtering and traffic policy.
 
-**Wired backbone.** All twenty workstations are cabled to a managed gigabit
-switch. Wi-Fi is available in the room for tablets and staff laptops, but the
-seats themselves are wired. Twenty concurrent students on shared Wi-Fi in one
-room is a self-inflicted performance problem, and cable is cheap.
+**Wired backbone.** Every workstation is cabled to a managed gigabit switch.
+Wi-Fi is available in the room for tablets and staff laptops, but the seats
+themselves are wired. A full class on shared Wi-Fi in one room is a
+self-inflicted performance problem, and cable is cheap.
 
 **Content filtering.** Non-optional in a school. DNS-level filtering at the
 gateway blocks adult content, malware domains and the obvious categories,
@@ -121,7 +118,7 @@ traffic scheduled outside teaching hours.
 
 ## The machines and the room
 
-Twenty workstations. We specified business-class small-form-factor desktops,
+We specified business-class small-form-factor desktops,
 the Dell OptiPlex, HP EliteDesk and Lenovo ThinkCentre class of machine, rather
 than consumer towers. The reasoning is unglamorous and correct:
 
@@ -142,10 +139,9 @@ watching boot screens. Eight minutes at the start of five lessons is forty
 minutes of teaching time gone every day, in a room that only exists to deliver
 teaching time.
 
-Specification per seat: quad-core processor, 8GB RAM, 256GB SSD, Windows 11
-Pro, 22" monitor, wired keyboard and mouse. Wired peripherals, deliberately.
-Wireless mice in a school lab means twenty sets of batteries to manage and
-twenty small objects to lose.
+Choose a wired keyboard and mouse at every seat, deliberately. Wireless mice in
+a school lab mean a set of batteries per seat to manage and a small object per
+seat to lose.
 
 The room itself: workstations in rows facing the board, with a perimeter run so
 the teacher can walk behind every student and see every screen. Screen
@@ -159,7 +155,7 @@ front with a projector, on the same network and able to demonstrate to the room.
 We built one machine exactly as it should be, with the operating system,
 updates, Office suite, browser, typing tutor, Scratch, Python and the practical
 software the Computer Studies and Data Processing syllabuses require, then
-imaged it and cloned that image to all twenty.
+imaged it and cloned that image to every machine.
 
 Every machine in the room is byte-identical. One problem has one solution, and
 a badly broken machine can be restored to known-good in under thirty minutes
@@ -214,7 +210,7 @@ the school's annual budget as a fixed line, not as something someone remembers.
 
 **Power for outages.** The lab is protected, not backed up. When the grid goes
 down mid-lesson, the lesson stops. A school that wants teaching to continue
-through outages needs backup power, sized from the load above; the dedicated
+through outages needs backup power, sized from the measured load; the dedicated
 circuit is ready for it, and it belongs in the next budget, not the next crisis.
 
 **A second person who knows the room.** A single named custodian is the right
@@ -227,8 +223,8 @@ None of that is a flaw in the build. It is the part of the build that is made
 of people and money rather than equipment, and it is the part that decides
 whether the room is still teaching in 2029.
 
-What the school has now is a room where twenty students can sit down at 8:00am
-on a Tuesday in Ipele and get a full lesson with working machines and working
+What the school has now is a room where a full class can sit down at 8:00am
+on a Tuesday and get a full lesson with working machines and working
 internet, without a member of staff having to be a technician. That is the
 whole point, and it was achieved almost entirely by decisions made before
 anything was plugged in.
