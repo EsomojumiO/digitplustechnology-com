@@ -60,13 +60,11 @@ export const portfolioProjects: PortfolioProject[] = [
       "managed-services",
     ],
     figures: [
-      { value: "7", label: "Desktop workstations" },
-      { value: "7", label: "Monitors, one per workstation" },
       { value: "Canon", label: "Printers, with consumables on hand" },
     ],
     delivered: [
-      "7 desktop workstations on SSD, at least 8GB RAM, on a board with a free slot to double it later",
-      "7 IPS monitors at 1080p, 21.5 to 24 inches, with HDMI and VGA inputs",
+      "Desktop workstations on SSD, on a board with a free slot so the RAM can be doubled later",
+      "IPS monitors, one per workstation, with HDMI and VGA inputs",
       "Canon printers, installed and shared on the network rather than tethered to one desk",
       "A buffer stock of Canon consumables, delivered with the hardware",
       "Serial capture, asset tags and warranty registration in the hospital’s name",
