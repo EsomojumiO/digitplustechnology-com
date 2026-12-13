@@ -88,14 +88,13 @@ export const portfolioProjects: PortfolioProject[] = [
     industry: "sme",
     location: "Abuja",
     summary:
-      "A twelve-person firm moved off personal laptops, shared passwords and WhatsApp file transfers onto Microsoft Entra ID and Intune, with access tied to the person and the device.",
+      "A small firm moved off personal laptops, shared passwords and WhatsApp file transfers onto Microsoft Entra ID and Intune, with access tied to the person and the device.",
     services: [
       "technology-advisory",
       "deployment-implementation",
       "managed-services",
     ],
     figures: [
-      { value: "12", label: "People, each on a named account" },
       { value: "1", label: "Licence: Microsoft 365 Business Premium" },
       { value: "Minutes", label: "To cut a leaver off mail, files and Teams" },
     ],
