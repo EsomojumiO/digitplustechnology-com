@@ -5,3 +5,4 @@
 - 13 Dec 2026: Removed the "3 weeks from start to handover" figure from the school lab portfolio entry. Nothing in the case study supports it.
 - 13 Dec 2026: Hospital case studies, related articles and the hospital portfolio entry no longer give the client's workstation and monitor counts ("seven-workstation", "first seven", "7 Desktop workstations"). Two titles changed to match, and the branded cover for the repeat-procurement article was regenerated with its new title.
 - 13 Dec 2026: Managed-devices case study and portfolio entry no longer give the law firm's headcount ("twelve-person", "12 People"), its city in the article, or a "four-minute offboarding" time. "We deployed" Business Premium now reads "We recommend".
+- 13 Dec 2026: Google reviews on the service pages now show the review text with "Google review" only; reviewer names are removed from the page and the data. The unpublished draft testimonials that named people and organisations are deleted.

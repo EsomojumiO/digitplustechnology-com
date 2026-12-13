@@ -47,11 +47,9 @@ export function GoogleReviewStrip() {
         </div>
         <ul className="grid w-full grid-cols-1 gap-x-10 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
           {googleReviews.map((r) => (
-            <li key={r.name} className="flex flex-col gap-1.5">
+            <li key={r.quote} className="flex flex-col gap-1.5">
               <p className="text-body text-text">&ldquo;{r.quote}&rdquo;</p>
-              <p className="text-caption text-muted">
-                {r.name} <span aria-hidden="true">·</span> Google review
-              </p>
+              <p className="text-caption text-muted">Google review</p>
             </li>
           ))}
         </ul>

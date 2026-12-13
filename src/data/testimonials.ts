@@ -37,17 +37,19 @@ const all: TestimonialContent[] = [
   /* ---- Google reviews — public, verbatim, approved by publication ----------
      These read as retail/hardware-store reviews. They support the hardware-supply
      line honestly; they do NOT speak to managed-services enterprise positioning,
-     which is why they render as a supporting strip and not as the main cards. */
+     which is why they render as a supporting strip and not as the main cards.
+     Reviewer names are not shown or stored here: each is attributed only as
+     "Google review". */
   {
     quote: "Great store for high-end computing systems",
-    name: "Dapo Nasir",
+    name: "Google review",
     source: "google-review",
     approved: true,
     ...GOOGLE_REVIEW_CONSENT,
   },
   {
     quote: "Excellent customer service and they deliver up to their reputation",
-    name: "Ibrahim",
+    name: "Google review",
     source: "google-review",
     approved: true,
     ...GOOGLE_REVIEW_CONSENT,
@@ -55,7 +57,7 @@ const all: TestimonialContent[] = [
   {
     quote:
       "Very good at sourcing components and building your computer very quickly",
-    name: "Othman Tofa",
+    name: "Google review",
     source: "google-review",
     approved: true,
     ...GOOGLE_REVIEW_CONSENT,
@@ -63,57 +65,22 @@ const all: TestimonialContent[] = [
   {
     quote:
       "I liked these people and I haven't had to return anything bought. They're good at what they do.",
-    name: "Emmanuel Aliyu",
+    name: "Google review",
     source: "google-review",
     approved: true,
     ...GOOGLE_REVIEW_CONSENT,
   },
   {
     quote: "Good service delivery and quality products",
-    name: "Praise-God Muagba",
+    name: "Google review",
     source: "google-review",
     approved: true,
     ...GOOGLE_REVIEW_CONSENT,
   },
 
-  /* ---- Direct testimonials — DRAFTS AWAITING WRITTEN APPROVAL --------------
-     Each is a suggestion we drafted, NOT something the person said. Flip
-     `approved` to true only on confirmation that the named person approved in
-     writing — and publish what came back, not what's written below. */
-
-  // PENDING APPROVAL — draft written; send status unconfirmed — see PLACEHOLDERS.md
-  // Identity withheld here to match the anonymised hospital case study. The
-  // real name and employer are tracked in PLACEHOLDERS.md ("PENDING — 3 direct
-  // testimonials"); restore them here only alongside written approval.
-  {
-    quote:
-      "DigitPlus has handled our IT infrastructure needs with a level of professionalism that's rare to find. Procurement is fast, the equipment is genuine, and their team understands what an organisation like ours cannot afford to have go down. They've earned our trust.",
-    name: "Withheld pending approval",
-    title: "CTO",
-    company: "Private hospital, Abuja",
-    source: "direct",
-    approved: false,
-  },
-
-  // PENDING APPROVAL — Arc. Henshaw (draft written; send status unconfirmed — see PLACEHOLDERS.md)
-  {
-    quote:
-      "From workstations to networking, DigitPlus equipped our practice end to end. They recommended what we actually needed rather than what was expensive, delivered on schedule, and have been responsive every time we've called since.",
-    name: "Arc. Henshaw",
-    company: "Greyboulders",
-    source: "direct",
-    approved: false,
-  },
-
-  // PENDING APPROVAL — Bashir Lawal (draft written; send status unconfirmed — see PLACEHOLDERS.md)
-  {
-    quote:
-      "Broadcast work doesn't forgive downtime. DigitPlus sourced and set up our systems quickly, and their after-sales support has kept us running without drama. Dependable people.",
-    name: "Bashir Lawal",
-    company: "DewDrop TV",
-    source: "direct",
-    approved: false,
-  },
+  /* ---- Direct testimonials ------------------------------------------------
+     None yet. Add one only with the named person's written approval, and
+     publish what came back, not a draft we wrote. */
 ];
 
 /**
